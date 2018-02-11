@@ -15,7 +15,7 @@ Inside the "index.html" page, you will be able to add almost "basic" HTML code..
 
 Using a text editor, you will be able to create your "index.html" page like this:
 
-`<html>
+<html>
 <head>
 <title>My webcam</title>
 </head>
@@ -25,6 +25,6 @@ Using a text editor, you will be able to create your "index.html" page like this
 <iframe src="/?action=stream" style="border:none;" width="640" height="480"></iframe>
 </p>
 </body>
-</html>`
+</html>
 
 If you have multiple input, you can create a master page to link other pages where the user will can select a specific camera.
