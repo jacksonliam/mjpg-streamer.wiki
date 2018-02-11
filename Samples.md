@@ -7,7 +7,7 @@ If you want to add some design to your HTTP stream. First you need to start your
 cd /usr/local/bin
 ./mjpg_streamer -i "input_uvc.so -d /dev/video0" -o "output_http.so -w /var/www/mysite"
 
-The input may be different, just a basic sample. You need to specify a folder where you will put your HTML code with "-w" option. You can't create subfolder, the internal Web Server doesn't support folder browsing.
+The input may be different, just a basic sample. With "-w" option you specify a folder where you will put your HTML code. From this folder, you will can't create sub-folders, the internal Web server doesn't support folder browsing. it's a flat system only.
 
 So, you can to create an initial page named "index.html" if you want that client side doesn't need to type an URL like http://your_server_name/?action=stream or http://your_server_name/mypage.html, just type the server name and obtain the main page !
 
