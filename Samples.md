@@ -27,4 +27,4 @@ Using a text editor, you will be able to create your "index.html" page like this
     </body>
     </html>
 
-If you have multiple inputs, you can create a master page then link sub pages where the user will be able to select a specific stream !
+TIP: If you have multiple inputs, you can create a master page then link sub pages where the user will be able to select a specific stream !
