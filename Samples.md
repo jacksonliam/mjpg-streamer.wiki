@@ -1,6 +1,6 @@
 This page contain some samples to explain how to use mjpg-streamer
 
-*** Using a front web page with "output_http.so"**
+# *Using a front web page with "output_http.so"
 
 If you want to add some design to your HTTP stream. First you need to start your application with these options:
 
